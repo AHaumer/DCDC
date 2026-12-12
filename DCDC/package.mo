@@ -3,7 +3,9 @@ package DCDC "DC/DC converters"
   extends Modelica.Icons.Package;
   import Modelica.Units.SI;
 
-  annotation (uses(Modelica(version="4.1.0")), Documentation(info="<html>
+  annotation (uses(Modelica(version="4.1.0")),
+    version="1.0.0",
+    versionDate="2026-12-12", Documentation(info="<html>
 <p>
 This is a demonstration step-up (boost), step-down (buck) and 4-quadrant (H-bridge) converters.
 </p>
