@@ -5,9 +5,9 @@ package DCDC "DC/DC converters"
 
   annotation (uses(Modelica(version="4.1.0")),
     version="1.0.0",
-    versionDate="2026-12-12", Documentation(info="<html>
+    versionDate="2026-12-14", Documentation(info="<html>
 <p>
-This is a demonstration step-up (boost), step-down (buck) and 4-quadrant (H-bridge) converters.
+This is a demonstration of step-up (boost), step-down (buck) and 4-quadrant (H-bridge) converters.
 </p>
 <p>
 &copy; <a href=\"mailto:anton.haumer@oth-regensburg.de\">Anton.Haumer@OTH-Regensburg.de</a>

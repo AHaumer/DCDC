@@ -3,7 +3,7 @@ class ReleaseNotes "Release Notes"
   extends Modelica.Icons.ReleaseNotes;
   annotation (preferredView="info",Documentation(info="<html>
 
-<h5>Version 1.0.0, 2026-12-12 Anton Haumer</h5>
+<h5>Version 1.0.0, 2026-12-14 Anton Haumer</h5>
 <ul>
   <li>Initial release</li>
 </ul>
